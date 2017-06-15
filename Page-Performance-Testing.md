@@ -8,5 +8,6 @@ All tools listed below are extensions that can be found in the Chrome Web Store 
 
 * Sonar by Catchpoint Systems Inc. 
 
-##Public internet sites
+## Public internet sites
+
 You can use GTmetrix 'https://gtmetrix.com/'
